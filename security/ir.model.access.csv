@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_project_management_submtest,project_management_submtest_group_user,model_project_management,base.group_user,1,1,1,1
+access_trello_setup_submtest,trello_setup_group_user,model_submtest_trello_setup,base.group_user,1,1,1,1
+access_trello_logs_submtest,trello_logs_group_user,model_submtest_trello_logs,base.group_user,1,1,1,1
+access_trello_webhook_submtest,trello_webhook_group_user,model_submtest_trello_webhook,base.group_user,1,1,1,1
